@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-11-28T14:53:33.569Z",
+    "generatedAt": "2026-11-28T23:13:18.134Z",
     "mode": "storm",
     "descriptionName": "Waldiez Repo - Latest (News Pulse)",
     "descriptionPurpose": "Auto-generated latest preset from a news-oriented feed.",
@@ -28,51 +28,69 @@
     "tracks": [
         {
             "mood": "storm",
-            "videoId": "thtNTMPrHp8",
-            "name": "🔴LIVE : Thiruparankundram Deepam | திருப்பரங்குன்றத்தில் இருந்து நேரலை",
+            "videoId": "MoNsrhJLdo4",
+            "name": "🔴LIVE : Today Headlines | இரவு 11 மணி தலைப்புச் செய்திகள் (28.11.2026)| 11 PM Headlines | Thanthi TV",
             "artist": "Thanthi TV"
         },
         {
             "mood": "storm",
-            "videoId": "CZE0h0gr3_0",
-            "name": "LIVE | Trump Drops NUCLEAR Bombshell On Iran | Declares EMERGENCY From Whitehouse;| Russia, China",
+            "videoId": "VmedgiHakKU",
+            "name": "LIVE: Iran America War News, Fresh Attacks on Bahrain & Kuwait | Iran's IRGC targets US Bases | N18G",
+            "artist": "News18 Urdu"
+        },
+        {
+            "mood": "storm",
+            "videoId": "akANVpDFCEg",
+            "name": "Good Morning America Full Broadcast — Saturday, November 28, 2026",
+            "artist": "ABC News"
+        },
+        {
+            "mood": "storm",
+            "videoId": "8kNaIkXpG4Q",
+            "name": "Israel Election 2026 Live Updates | 11 PM Headlines Geo News (28 Nov 2026)",
+            "artist": "Geo News"
+        },
+        {
+            "mood": "storm",
+            "videoId": "Xux4DAy9BJ8",
+            "name": "TRUMP SPEECH LIVE: Trump DROPS BOMBSHELL — IMMEDIATE Lockdown Declared Across America | World News",
+            "artist": "ET Now World"
+        },
+        {
+            "mood": "storm",
+            "videoId": "QMRxpeATXgU",
+            "name": "ABC World News Tonight with David Muir Full Broadcast  Nov  28, 2026  ABC News",
+            "artist": "Deep in My Heart"
+        },
+        {
+            "mood": "storm",
+            "videoId": "_VNyRJPqlvo",
+            "name": "Breaking News LIVE | ‘Donald Trump | Trump Emergency Address After Israel-Iran Strikes | US on Edge",
             "artist": "Times Now"
         },
         {
             "mood": "storm",
-            "videoId": "JDS-xoMABw8",
-            "name": "🔴LIVE: আজকের টপ আন্তর্জাতিক সংবাদ | BBC World News Bangla | 29 Nov 2026 | বিশ্বজুড়ে এখন যা ঘটছে",
-            "artist": "আন্তর্জাতিক সংবাদ"
+            "videoId": "iJFUP0I3bjA",
+            "name": "🔴 LIVE  :  News 1st: Prime Time Sinhala News  |  10 PM (28.11.2026)රාත්‍රී 10.00 ප්‍රධාන ප්‍රවෘත්ති",
+            "artist": "Newsfirst Sri Lanka"
         },
         {
             "mood": "storm",
-            "videoId": "USqW32rBGI0",
-            "name": "Congress-BSP Alliance News LIVE: मायावती की तरफ जाएगी कांग्रेस? | Akhilesh Yadav | UP Seat Sharing",
-            "artist": "ABP NEWS"
+            "videoId": "x0iiBMJ8Fcc",
+            "name": "LIVE with Dr. Shahid Masood | Some Important News | 28 NOV 2026 | GNN",
+            "artist": "GNN"
         },
         {
             "mood": "storm",
-            "videoId": "2n3NGH-bAK4",
-            "name": "এটিএন বাংলার বিকেল ৪ টার সংবাদ । ২৮.১১.২০২৬ | Today News | Ajker News | BD News | ATN Bangla News",
-            "artist": "ATN Bangla News"
+            "videoId": "yJed7mDNPmU",
+            "name": "US Releases More Declassified UFO Footage | 9 PM Headlines Geo News (28 Nov 2026)",
+            "artist": "Geo News"
         },
         {
             "mood": "storm",
-            "videoId": "66YG56UuwGk",
-            "name": "Marco Rubio LIVE: Chilling Iran Warning Sparks Fresh Fears of Nuclear Crisis | US Iran tensions LIVE",
-            "artist": "Times Now"
-        },
-        {
-            "mood": "storm",
-            "videoId": "vIs4fr6JFSA",
-            "name": "🔴LIVE : Today Headlines | மதியம் 2 மணி தலைப்புச் செய்திகள் (28.11.2026) | 2 PM Headlines | ThanthiTV",
-            "artist": "Thanthi TV"
-        },
-        {
-            "mood": "storm",
-            "videoId": "99lQl1bVxrE",
-            "name": "Marathi News Top Headlines Today LIVE | 28 Nov | Shinde Vs Thackeray | Vijay Wadettiwar | Pune Crime",
-            "artist": "News18 Marathi"
+            "videoId": "EA0H2fO12oc",
+            "name": "Global News Today Radio 🎧 🌎 LIVE 24/7 | Music & World Headlines | THE DAILY NOW!",
+            "artist": "THE DAILY NOW! RADIO 🎧"
         }
     ],
     "sourceFilters": {

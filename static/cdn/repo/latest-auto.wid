@@ -1,9 +1,9 @@
 $schema: "https://xperiens.waldiez.io/schema/v1/manifest"
 
 identity:
-  wid: "wdz://waldiez/player/repo/latest-auto/20261128T145333.699Z-l4t35t"
+  wid: "wdz://waldiez/player/repo/latest-auto/20261128T231318.168Z-l4t35t"
   type: "state"
-  created: "2026-11-28T14:53:33.699Z"
+  created: "2026-11-28T23:13:18.168Z"
 
 description:
   name: "Waldiez Repo - Latest (News Pulse)"
@@ -20,7 +20,7 @@ interface:
   capabilities:
     - "waldiez.player.state.preferences.v1"
   capability_ids:
-    "waldiez.player.state.preferences.v1": "wdz://waldiez/player/capability/20261128T145333.699Z-l4t35t"
+    "waldiez.player.state.preferences.v1": "wdz://waldiez/player/capability/20261128T231318.168Z-l4t35t"
   operations:
     - name: "import-preferences"
       description: "Apply preset to local player settings."
@@ -53,45 +53,69 @@ state:
     storm:
       - type: "youtube"
         ytType: "video"
-        videoId: "CZE0h0gr3_0"
-        name: "LIVE | Trump Drops NUCLEAR Bombshell On Iran | Declares EMERGENCY From Whitehouse;| Russia, China"
-        artist: "Times Now"
-        chapter: null
-      - type: "youtube"
-        ytType: "video"
-        videoId: "JDS-xoMABw8"
-        name: "🔴LIVE: আজকের টপ আন্তর্জাতিক সংবাদ | BBC World News Bangla | 29 Nov 2026 | বিশ্বজুড়ে এখন যা ঘটছে"
-        artist: "আন্তর্জাতিক সংবাদ"
-        chapter: null
-      - type: "youtube"
-        ytType: "video"
-        videoId: "USqW32rBGI0"
-        name: "Congress-BSP Alliance News LIVE: मायावती की तरफ जाएगी कांग्रेस? | Akhilesh Yadav | UP Seat Sharing"
-        artist: "ABP NEWS"
-        chapter: null
-      - type: "youtube"
-        ytType: "video"
-        videoId: "2n3NGH-bAK4"
-        name: "এটিএন বাংলার বিকেল ৪ টার সংবাদ । ২৮.১১.২০২৬ | Today News | Ajker News | BD News | ATN Bangla News"
-        artist: "ATN Bangla News"
-        chapter: null
-      - type: "youtube"
-        ytType: "video"
-        videoId: "66YG56UuwGk"
-        name: "Marco Rubio LIVE: Chilling Iran Warning Sparks Fresh Fears of Nuclear Crisis | US Iran tensions LIVE"
-        artist: "Times Now"
-        chapter: null
-      - type: "youtube"
-        ytType: "video"
-        videoId: "vIs4fr6JFSA"
-        name: "🔴LIVE : Today Headlines | மதியம் 2 மணி தலைப்புச் செய்திகள் (28.11.2026) | 2 PM Headlines | ThanthiTV"
+        videoId: "MoNsrhJLdo4"
+        name: "🔴LIVE : Today Headlines | இரவு 11 மணி தலைப்புச் செய்திகள் (28.11.2026)| 11 PM Headlines | Thanthi TV"
         artist: "Thanthi TV"
         chapter: null
       - type: "youtube"
         ytType: "video"
-        videoId: "99lQl1bVxrE"
-        name: "Marathi News Top Headlines Today LIVE | 28 Nov | Shinde Vs Thackeray | Vijay Wadettiwar | Pune Crime"
-        artist: "News18 Marathi"
+        videoId: "VmedgiHakKU"
+        name: "LIVE: Iran America War News, Fresh Attacks on Bahrain & Kuwait | Iran's IRGC targets US Bases | N18G"
+        artist: "News18 Urdu"
+        chapter: null
+      - type: "youtube"
+        ytType: "video"
+        videoId: "akANVpDFCEg"
+        name: "Good Morning America Full Broadcast — Saturday, November 28, 2026"
+        artist: "ABC News"
+        chapter: null
+      - type: "youtube"
+        ytType: "video"
+        videoId: "8kNaIkXpG4Q"
+        name: "Israel Election 2026 Live Updates | 11 PM Headlines Geo News (28 Nov 2026)"
+        artist: "Geo News"
+        chapter: null
+      - type: "youtube"
+        ytType: "video"
+        videoId: "Xux4DAy9BJ8"
+        name: "TRUMP SPEECH LIVE: Trump DROPS BOMBSHELL — IMMEDIATE Lockdown Declared Across America | World News"
+        artist: "ET Now World"
+        chapter: null
+      - type: "youtube"
+        ytType: "video"
+        videoId: "QMRxpeATXgU"
+        name: "ABC World News Tonight with David Muir Full Broadcast  Nov  28, 2026  ABC News"
+        artist: "Deep in My Heart"
+        chapter: null
+      - type: "youtube"
+        ytType: "video"
+        videoId: "_VNyRJPqlvo"
+        name: "Breaking News LIVE | ‘Donald Trump | Trump Emergency Address After Israel-Iran Strikes | US on Edge"
+        artist: "Times Now"
+        chapter: null
+      - type: "youtube"
+        ytType: "video"
+        videoId: "iJFUP0I3bjA"
+        name: "🔴 LIVE  :  News 1st: Prime Time Sinhala News  |  10 PM (28.11.2026)රාත්‍රී 10.00 ප්‍රධාන ප්‍රවෘත්ති"
+        artist: "Newsfirst Sri Lanka"
+        chapter: null
+      - type: "youtube"
+        ytType: "video"
+        videoId: "x0iiBMJ8Fcc"
+        name: "LIVE with Dr. Shahid Masood | Some Important News | 28 NOV 2026 | GNN"
+        artist: "GNN"
+        chapter: null
+      - type: "youtube"
+        ytType: "video"
+        videoId: "yJed7mDNPmU"
+        name: "US Releases More Declassified UFO Footage | 9 PM Headlines Geo News (28 Nov 2026)"
+        artist: "Geo News"
+        chapter: null
+      - type: "youtube"
+        ytType: "video"
+        videoId: "EA0H2fO12oc"
+        name: "Global News Today Radio 🎧 🌎 LIVE 24/7 | Music & World Headlines | THE DAILY NOW!"
+        artist: "THE DAILY NOW! RADIO 🎧"
         chapter: null
   moodCustomizations:
     {}
@@ -102,7 +126,7 @@ execution:
   protocol: "wdz://protocols/local-storage-v1"
 
 lifecycle:
-  exported_at: "2026-11-28T14:53:33.699Z"
+  exported_at: "2026-11-28T23:13:18.168Z"
   note: "Update from your upstream news/music classifier feed."
-  source_generated_at: "2026-11-28T14:53:33.569Z"
-  validation: "validation enabled: accepted 7/8 tracks; maxAgeHours=72 minKeywordHits=1; rejected: thtNTMPrHp8 (recent, keywords:6, no blocked terms, trusted-channel ok, llm score 45 < 70)"
+  source_generated_at: "2026-11-28T23:13:18.134Z"
+  validation: "validation enabled: accepted 11/11 tracks; maxAgeHours=72 minKeywordHits=1"
