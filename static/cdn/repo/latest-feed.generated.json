@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-11-28T23:13:18.134Z",
+    "generatedAt": "2026-11-29T05:01:15.453Z",
     "mode": "storm",
     "descriptionName": "Waldiez Repo - Latest (News Pulse)",
     "descriptionPurpose": "Auto-generated latest preset from a news-oriented feed.",
@@ -28,69 +28,75 @@
     "tracks": [
         {
             "mood": "storm",
-            "videoId": "MoNsrhJLdo4",
-            "name": "🔴LIVE : Today Headlines | இரவு 11 மணி தலைப்புச் செய்திகள் (28.11.2026)| 11 PM Headlines | Thanthi TV",
-            "artist": "Thanthi TV"
-        },
-        {
-            "mood": "storm",
-            "videoId": "VmedgiHakKU",
-            "name": "LIVE: Iran America War News, Fresh Attacks on Bahrain & Kuwait | Iran's IRGC targets US Bases | N18G",
+            "videoId": "aLJjPY0qX68",
+            "name": "Eisenkot’s Major Political Move! Is Israel Heading for a New Government? | Israel | Netanyahu | N18G",
             "artist": "News18 Urdu"
         },
         {
             "mood": "storm",
-            "videoId": "akANVpDFCEg",
-            "name": "Good Morning America Full Broadcast — Saturday, November 28, 2026",
-            "artist": "ABC News"
-        },
-        {
-            "mood": "storm",
-            "videoId": "8kNaIkXpG4Q",
-            "name": "Israel Election 2026 Live Updates | 11 PM Headlines Geo News (28 Nov 2026)",
-            "artist": "Geo News"
-        },
-        {
-            "mood": "storm",
-            "videoId": "Xux4DAy9BJ8",
-            "name": "TRUMP SPEECH LIVE: Trump DROPS BOMBSHELL — IMMEDIATE Lockdown Declared Across America | World News",
-            "artist": "ET Now World"
-        },
-        {
-            "mood": "storm",
-            "videoId": "QMRxpeATXgU",
-            "name": "ABC World News Tonight with David Muir Full Broadcast  Nov  28, 2026  ABC News",
-            "artist": "Deep in My Heart"
-        },
-        {
-            "mood": "storm",
-            "videoId": "_VNyRJPqlvo",
-            "name": "Breaking News LIVE | ‘Donald Trump | Trump Emergency Address After Israel-Iran Strikes | US on Edge",
+            "videoId": "onhuJrOVSMo",
+            "name": "LIVE: Marco Rubio's Chilling Nuclear Warning | America Braces For Major Emergency | US News LIVE",
             "artist": "Times Now"
         },
         {
             "mood": "storm",
-            "videoId": "iJFUP0I3bjA",
-            "name": "🔴 LIVE  :  News 1st: Prime Time Sinhala News  |  10 PM (28.11.2026)රාත්‍රී 10.00 ප්‍රධාන ප්‍රවෘත්ති",
-            "artist": "Newsfirst Sri Lanka"
+            "videoId": "bMOZvyRB_Pk",
+            "name": "India & World News LIVE: Ramayana crosses ₹1 | DMK backs the Centre's | US disables a ship | 28 Nov",
+            "artist": "The Pulse News"
         },
         {
             "mood": "storm",
-            "videoId": "x0iiBMJ8Fcc",
-            "name": "LIVE with Dr. Shahid Masood | Some Important News | 28 NOV 2026 | GNN",
-            "artist": "GNN"
+            "videoId": "CGX2IBabOFk",
+            "name": "Iran America War Updates: US एयरक्राफ्ट पर ईरान का मिसाइल अटैक! LIVE | Trump | IRGC |Hormuz",
+            "artist": "TV9 Bharatvarsh"
         },
         {
             "mood": "storm",
-            "videoId": "yJed7mDNPmU",
-            "name": "US Releases More Declassified UFO Footage | 9 PM Headlines Geo News (28 Nov 2026)",
-            "artist": "Geo News"
+            "videoId": "eBy7q-dzdbE",
+            "name": "BBC Bangla News | November 29, 2026 | BBC News | Bengali News | BBC News Live | Bangla News Today",
+            "artist": "Bangla News Today"
         },
         {
             "mood": "storm",
-            "videoId": "EA0H2fO12oc",
-            "name": "Global News Today Radio 🎧 🌎 LIVE 24/7 | Music & World Headlines | THE DAILY NOW!",
-            "artist": "THE DAILY NOW! RADIO 🎧"
+            "videoId": "nyp7Lvl5UnQ",
+            "name": "Aaj Ki Taaza Khabar LIVE | Bengal Encounter News | Pariseeman Bill | Yogi | Akhilesh | Modi | BJP",
+            "artist": "NDTV India"
+        },
+        {
+            "mood": "storm",
+            "videoId": "x83TxkcR2mM",
+            "name": "Delimitation Bill News LIVE: परिसीमन बिल के बीच आई चौंकाने वाली खबर!| BJP | PM Modi | Congress",
+            "artist": "ABP NEWS"
+        },
+        {
+            "mood": "storm",
+            "videoId": "SQRzGKT_nxk",
+            "name": "WORLD NEWS | 28TH NOVEMBER 2026 | AIT LIVE",
+            "artist": "Africa Independent Television"
+        },
+        {
+            "mood": "storm",
+            "videoId": "F_fqcc3gRu0",
+            "name": "Aaj Ki Taja Khabar LIVE: आज की ताजा 100 बड़ी खबरें | Headlines | 100 News | 29 November | Breaking",
+            "artist": "ABP NEWS"
+        },
+        {
+            "mood": "storm",
+            "videoId": "CQn_jV4_6Vg",
+            "name": "LIVE: ABC News Live - Saturday, November 28",
+            "artist": "ABC News"
+        },
+        {
+            "mood": "storm",
+            "videoId": "1ySxkTJ8jyg",
+            "name": "CNN Live Stream Nov 28 | Breaking News, Top Stories & World Headlines 24/7",
+            "artist": "NewsStreamer"
+        },
+        {
+            "mood": "storm",
+            "videoId": "50QkOFUltqQ",
+            "name": "🔴LIVE: আজকের টপ আন্তর্জাতিক সংবাদ | BBC World News Bangla | 29 Nov 2026 | বিশ্বজুড়ে এখন যা ঘটছে",
+            "artist": "WORLD BANGLA TV LIVE"
         }
     ],
     "sourceFilters": {
