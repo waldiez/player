@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-11-29T05:01:15.453Z",
+    "generatedAt": "2026-11-29T14:52:55.113Z",
     "mode": "storm",
     "descriptionName": "Waldiez Repo - Latest (News Pulse)",
     "descriptionPurpose": "Auto-generated latest preset from a news-oriented feed.",
@@ -28,75 +28,63 @@
     "tracks": [
         {
             "mood": "storm",
-            "videoId": "aLJjPY0qX68",
-            "name": "Eisenkot’s Major Political Move! Is Israel Heading for a New Government? | Israel | Netanyahu | N18G",
-            "artist": "News18 Urdu"
+            "videoId": "V8HzWXscpCs",
+            "name": "🔴LIVE: আজকের টপ আন্তর্জাতিক সংবাদ | BBC World News Bangla | 30 Nov 2026 | বিশ্বজুড়ে এখন যা ঘটছে",
+            "artist": "আন্তর্জাতিক সংবাদ"
         },
         {
             "mood": "storm",
-            "videoId": "onhuJrOVSMo",
-            "name": "LIVE: Marco Rubio's Chilling Nuclear Warning | America Braces For Major Emergency | US News LIVE",
+            "videoId": "VNerRLZ2JOs",
+            "name": "ਪੰਜਾਬੀ ਖ਼ਬਰਾਂ | Punjabi News Live Today | Latest Punjab News",
+            "artist": "CK Time TV North America"
+        },
+        {
+            "mood": "storm",
+            "videoId": "1JRQ4V35dbY",
+            "name": "Gujarat Fatafat News LIVE | ગુજરાતના મહત્વના સમાચાર ફટાફટ | Latest Gujarati News | News18 Gujarati",
+            "artist": "News18 Gujarati"
+        },
+        {
+            "mood": "storm",
+            "videoId": "GzfGJvCqugo",
+            "name": "ਪੰਜਾਬੀ ਖ਼ਬਰਾਂ | Punjabi News Live Today | Latest Punjab News",
+            "artist": "CK Time TV North America"
+        },
+        {
+            "mood": "storm",
+            "videoId": "j1pyeDlKKas",
+            "name": "ABC World News Tonight with David Muir Full Broadcast - Nov. 29, 2026",
+            "artist": "Islamic Gun Gun"
+        },
+        {
+            "mood": "storm",
+            "videoId": "pjWai86DJZI",
+            "name": "🔴LIVE: আজকের টপ আন্তর্জাতিক সংবাদ | BBC World News Bangla | 29 Nov 2026 | বিশ্বজুড়ে এখন যা ঘটছে",
+            "artist": "Today latest News"
+        },
+        {
+            "mood": "storm",
+            "videoId": "GgvXyfBxGvs",
+            "name": "আন্তর্জাতিক সংবাদ | বিকাল ৪টা | ২৯ নভেম্বর ২০২৬ | Somoy TV Bulletin 4pm | Latest International News",
+            "artist": "SOMOY TV Bulletin"
+        },
+        {
+            "mood": "storm",
+            "videoId": "l0J1L5--i-M",
+            "name": "Marco Rubio LIVE: Chilling Iran Warning Sparks Fresh Fears of Nuclear Crisis | US Iran tensions LIVE",
             "artist": "Times Now"
         },
         {
             "mood": "storm",
-            "videoId": "bMOZvyRB_Pk",
-            "name": "India & World News LIVE: Ramayana crosses ₹1 | DMK backs the Centre's | US disables a ship | 28 Nov",
-            "artist": "The Pulse News"
+            "videoId": "Rd0I1k2UOfU",
+            "name": "Trump LIVE: 'WW3 on the Line?' Trump Shocks the World | Trump Speech LIVE | Breaking News | US News",
+            "artist": "Times Now"
         },
         {
             "mood": "storm",
-            "videoId": "CGX2IBabOFk",
-            "name": "Iran America War Updates: US एयरक्राफ्ट पर ईरान का मिसाइल अटैक! LIVE | Trump | IRGC |Hormuz",
-            "artist": "TV9 Bharatvarsh"
-        },
-        {
-            "mood": "storm",
-            "videoId": "eBy7q-dzdbE",
-            "name": "BBC Bangla News | November 29, 2026 | BBC News | Bengali News | BBC News Live | Bangla News Today",
-            "artist": "Bangla News Today"
-        },
-        {
-            "mood": "storm",
-            "videoId": "nyp7Lvl5UnQ",
-            "name": "Aaj Ki Taaza Khabar LIVE | Bengal Encounter News | Pariseeman Bill | Yogi | Akhilesh | Modi | BJP",
-            "artist": "NDTV India"
-        },
-        {
-            "mood": "storm",
-            "videoId": "x83TxkcR2mM",
-            "name": "Delimitation Bill News LIVE: परिसीमन बिल के बीच आई चौंकाने वाली खबर!| BJP | PM Modi | Congress",
-            "artist": "ABP NEWS"
-        },
-        {
-            "mood": "storm",
-            "videoId": "SQRzGKT_nxk",
-            "name": "WORLD NEWS | 28TH NOVEMBER 2026 | AIT LIVE",
-            "artist": "Africa Independent Television"
-        },
-        {
-            "mood": "storm",
-            "videoId": "F_fqcc3gRu0",
-            "name": "Aaj Ki Taja Khabar LIVE: आज की ताजा 100 बड़ी खबरें | Headlines | 100 News | 29 November | Breaking",
-            "artist": "ABP NEWS"
-        },
-        {
-            "mood": "storm",
-            "videoId": "CQn_jV4_6Vg",
-            "name": "LIVE: ABC News Live - Saturday, November 28",
-            "artist": "ABC News"
-        },
-        {
-            "mood": "storm",
-            "videoId": "1ySxkTJ8jyg",
-            "name": "CNN Live Stream Nov 28 | Breaking News, Top Stories & World Headlines 24/7",
-            "artist": "NewsStreamer"
-        },
-        {
-            "mood": "storm",
-            "videoId": "50QkOFUltqQ",
-            "name": "🔴LIVE: আজকের টপ আন্তর্জাতিক সংবাদ | BBC World News Bangla | 29 Nov 2026 | বিশ্বজুড়ে এখন যা ঘটছে",
-            "artist": "WORLD BANGLA TV LIVE"
+            "videoId": "vG6wXSIyfhk",
+            "name": "TV Patrol Weekend Livestream | November 29, 2026 Full Episode Replay",
+            "artist": "ABS-CBN News"
         }
     ],
     "sourceFilters": {
