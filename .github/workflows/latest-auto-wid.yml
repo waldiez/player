@@ -1,9 +1,9 @@
 name: latest-auto-wid
 
 on:
-  schedule:
+  # schedule:
     # - cron: "12 */6 * * *"
-    - cron: '0 */6 * * *'
+  #  - cron: '0 */6 * * *'
   workflow_dispatch:
 
 permissions:
