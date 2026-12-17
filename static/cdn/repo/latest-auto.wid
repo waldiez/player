@@ -1,9 +1,9 @@
 $schema: "https://xperiens.waldiez.io/schema/v1/manifest"
 
 identity:
-  wid: "wdz://waldiez/player/repo/latest-auto/20261129T145255.244Z-l4t35t"
+  wid: "wdz://waldiez/player/repo/latest-auto/20261217T191810.730Z-l4t35t"
   type: "state"
-  created: "2026-11-29T14:52:55.244Z"
+  created: "2026-12-17T19:18:10.730Z"
 
 description:
   name: "Waldiez Repo - Latest (News Pulse)"
@@ -20,7 +20,7 @@ interface:
   capabilities:
     - "waldiez.player.state.preferences.v1"
   capability_ids:
-    "waldiez.player.state.preferences.v1": "wdz://waldiez/player/capability/20261129T145255.244Z-l4t35t"
+    "waldiez.player.state.preferences.v1": "wdz://waldiez/player/capability/20261217T191810.730Z-l4t35t"
   operations:
     - name: "import-preferences"
       description: "Apply preset to local player settings."
@@ -53,63 +53,57 @@ state:
     storm:
       - type: "youtube"
         ytType: "video"
-        videoId: "V8HzWXscpCs"
-        name: "🔴LIVE: আজকের টপ আন্তর্জাতিক সংবাদ | BBC World News Bangla | 30 Nov 2026 | বিশ্বজুড়ে এখন যা ঘটছে"
-        artist: "আন্তর্জাতিক সংবাদ"
+        videoId: "gI3pPboDRw8"
+        name: "🔴LIVE: Today Headlines | இரவு 11 மணி தலைப்புச் செய்திகள் (17.12.2026) | 11 PM Headlines | Thanthi TV"
+        artist: "Thanthi TV"
         chapter: null
       - type: "youtube"
         ytType: "video"
-        videoId: "VNerRLZ2JOs"
-        name: "ਪੰਜਾਬੀ ਖ਼ਬਰਾਂ | Punjabi News Live Today | Latest Punjab News"
-        artist: "CK Time TV North America"
-        chapter: null
-      - type: "youtube"
-        ytType: "video"
-        videoId: "1JRQ4V35dbY"
-        name: "Gujarat Fatafat News LIVE | ગુજરાતના મહત્વના સમાચાર ફટાફટ | Latest Gujarati News | News18 Gujarati"
+        videoId: "QkE7tA5vOmk"
+        name: "Gujarat Today's News LIVE | આજના તમામ મહત્વના સમાચાર | Superfast News | Weather | News18 Gujarati"
         artist: "News18 Gujarati"
         chapter: null
       - type: "youtube"
         ytType: "video"
-        videoId: "GzfGJvCqugo"
-        name: "ਪੰਜਾਬੀ ਖ਼ਬਰਾਂ | Punjabi News Live Today | Latest Punjab News"
-        artist: "CK Time TV North America"
+        videoId: "dRpxrGamIyk"
+        name: " Trending News, Viral News, Today News, Live News, World News, News Update, ताजा खबर, आज की बड़ी खबर"
+        artist: "VIRALNEWS 24"
         chapter: null
       - type: "youtube"
         ytType: "video"
-        videoId: "j1pyeDlKKas"
-        name: "ABC World News Tonight with David Muir Full Broadcast - Nov. 29, 2026"
-        artist: "Islamic Gun Gun"
+        videoId: "ZUGWDHLYv1s"
+        name: "LIVE with Dr. Shahid Masood | Betrayal After Betrayal | 17 Dec 2026 | GNN"
+        artist: "GNN"
         chapter: null
       - type: "youtube"
         ytType: "video"
-        videoId: "pjWai86DJZI"
-        name: "🔴LIVE: আজকের টপ আন্তর্জাতিক সংবাদ | BBC World News Bangla | 29 Nov 2026 | বিশ্বজুড়ে এখন যা ঘটছে"
-        artist: "Today latest News"
+        videoId: "KXcpnI6MGSg"
+        name: "LIVE: Dhaka Provokes India with ‘Akhand Bangla’ Map | The Palki Sharma Show | IGR"
+        artist: "India Global Review"
         chapter: null
       - type: "youtube"
         ytType: "video"
-        videoId: "GgvXyfBxGvs"
-        name: "আন্তর্জাতিক সংবাদ | বিকাল ৪টা | ২৯ নভেম্বর ২০২৬ | Somoy TV Bulletin 4pm | Latest International News"
-        artist: "SOMOY TV Bulletin"
+        videoId: "MRpkIAe639k"
+        name: "'Time To End War': Indian PM Modi Offers 3-Point Plan to End Russia-Ukraine War | Vantage"
+        artist: "Firstpost"
         chapter: null
       - type: "youtube"
         ytType: "video"
-        videoId: "l0J1L5--i-M"
-        name: "Marco Rubio LIVE: Chilling Iran Warning Sparks Fresh Fears of Nuclear Crisis | US Iran tensions LIVE"
-        artist: "Times Now"
+        videoId: "UsNXdqJOqkw"
+        name: "Ye Bharat Ki Baat Hai LIVE: आई बड़ी खबर | Rahul Gandhi Saharanpur Rally | PM Modi Zelenskyy Meeting"
+        artist: "Republic Bharat"
         chapter: null
       - type: "youtube"
         ytType: "video"
-        videoId: "Rd0I1k2UOfU"
-        name: "Trump LIVE: 'WW3 on the Line?' Trump Shocks the World | Trump Speech LIVE | Breaking News | US News"
-        artist: "Times Now"
+        videoId: "Vr9bmWm-y78"
+        name: "World News LIVE: Sachs’ Bombshell, “Ukraine Was a US Project!” Claims US Knew War Was Coming!"
+        artist: "Times Now World"
         chapter: null
       - type: "youtube"
         ytType: "video"
-        videoId: "vG6wXSIyfhk"
-        name: "TV Patrol Weekend Livestream | November 29, 2026 Full Episode Replay"
-        artist: "ABS-CBN News"
+        videoId: "zqSE5Kes3XA"
+        name: "LIVE | Hormuz Crisis: Four Tankers Ablaze as Iran Warns US Warships |  Firstpost Live"
+        artist: "Firstpost"
         chapter: null
   moodCustomizations:
     {}
@@ -120,7 +114,7 @@ execution:
   protocol: "wdz://protocols/local-storage-v1"
 
 lifecycle:
-  exported_at: "2026-11-29T14:52:55.244Z"
+  exported_at: "2026-12-17T19:18:10.730Z"
   note: "Update from your upstream news/music classifier feed."
-  source_generated_at: "2026-11-29T14:52:55.113Z"
-  validation: "validation enabled: accepted 10/10 tracks; maxAgeHours=72 minKeywordHits=1"
+  source_generated_at: "2026-12-17T19:18:10.691Z"
+  validation: "validation enabled: accepted 9/10 tracks; maxAgeHours=72 minKeywordHits=1; rejected: AXj-yTVtDYc (recent, keywords:6, no blocked terms, trusted-channel ok, llm score 45 < 70)"

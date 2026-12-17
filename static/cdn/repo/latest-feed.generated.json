@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-11-29T14:52:55.113Z",
+    "generatedAt": "2026-12-17T19:18:10.691Z",
     "mode": "storm",
     "descriptionName": "Waldiez Repo - Latest (News Pulse)",
     "descriptionPurpose": "Auto-generated latest preset from a news-oriented feed.",
@@ -28,63 +28,63 @@
     "tracks": [
         {
             "mood": "storm",
-            "videoId": "V8HzWXscpCs",
-            "name": "🔴LIVE: আজকের টপ আন্তর্জাতিক সংবাদ | BBC World News Bangla | 30 Nov 2026 | বিশ্বজুড়ে এখন যা ঘটছে",
-            "artist": "আন্তর্জাতিক সংবাদ"
+            "videoId": "gI3pPboDRw8",
+            "name": "🔴LIVE: Today Headlines | இரவு 11 மணி தலைப்புச் செய்திகள் (17.12.2026) | 11 PM Headlines | Thanthi TV",
+            "artist": "Thanthi TV"
         },
         {
             "mood": "storm",
-            "videoId": "VNerRLZ2JOs",
-            "name": "ਪੰਜਾਬੀ ਖ਼ਬਰਾਂ | Punjabi News Live Today | Latest Punjab News",
-            "artist": "CK Time TV North America"
-        },
-        {
-            "mood": "storm",
-            "videoId": "1JRQ4V35dbY",
-            "name": "Gujarat Fatafat News LIVE | ગુજરાતના મહત્વના સમાચાર ફટાફટ | Latest Gujarati News | News18 Gujarati",
+            "videoId": "QkE7tA5vOmk",
+            "name": "Gujarat Today's News LIVE | આજના તમામ મહત્વના સમાચાર | Superfast News | Weather | News18 Gujarati",
             "artist": "News18 Gujarati"
         },
         {
             "mood": "storm",
-            "videoId": "GzfGJvCqugo",
-            "name": "ਪੰਜਾਬੀ ਖ਼ਬਰਾਂ | Punjabi News Live Today | Latest Punjab News",
-            "artist": "CK Time TV North America"
+            "videoId": "dRpxrGamIyk",
+            "name": " Trending News, Viral News, Today News, Live News, World News, News Update, ताजा खबर, आज की बड़ी खबर",
+            "artist": "VIRALNEWS 24"
         },
         {
             "mood": "storm",
-            "videoId": "j1pyeDlKKas",
-            "name": "ABC World News Tonight with David Muir Full Broadcast - Nov. 29, 2026",
-            "artist": "Islamic Gun Gun"
+            "videoId": "AXj-yTVtDYc",
+            "name": "Bijoy Concert Live From Chattogram | Sobar Aage Bangladesh | বিজয় কনসার্ট লাইভ চট্টগ্রাম",
+            "artist": "Channel One News"
         },
         {
             "mood": "storm",
-            "videoId": "pjWai86DJZI",
-            "name": "🔴LIVE: আজকের টপ আন্তর্জাতিক সংবাদ | BBC World News Bangla | 29 Nov 2026 | বিশ্বজুড়ে এখন যা ঘটছে",
-            "artist": "Today latest News"
+            "videoId": "ZUGWDHLYv1s",
+            "name": "LIVE with Dr. Shahid Masood | Betrayal After Betrayal | 17 Dec 2026 | GNN",
+            "artist": "GNN"
         },
         {
             "mood": "storm",
-            "videoId": "GgvXyfBxGvs",
-            "name": "আন্তর্জাতিক সংবাদ | বিকাল ৪টা | ২৯ নভেম্বর ২০২৬ | Somoy TV Bulletin 4pm | Latest International News",
-            "artist": "SOMOY TV Bulletin"
+            "videoId": "KXcpnI6MGSg",
+            "name": "LIVE: Dhaka Provokes India with ‘Akhand Bangla’ Map | The Palki Sharma Show | IGR",
+            "artist": "India Global Review"
         },
         {
             "mood": "storm",
-            "videoId": "l0J1L5--i-M",
-            "name": "Marco Rubio LIVE: Chilling Iran Warning Sparks Fresh Fears of Nuclear Crisis | US Iran tensions LIVE",
-            "artist": "Times Now"
+            "videoId": "MRpkIAe639k",
+            "name": "'Time To End War': Indian PM Modi Offers 3-Point Plan to End Russia-Ukraine War | Vantage",
+            "artist": "Firstpost"
         },
         {
             "mood": "storm",
-            "videoId": "Rd0I1k2UOfU",
-            "name": "Trump LIVE: 'WW3 on the Line?' Trump Shocks the World | Trump Speech LIVE | Breaking News | US News",
-            "artist": "Times Now"
+            "videoId": "UsNXdqJOqkw",
+            "name": "Ye Bharat Ki Baat Hai LIVE: आई बड़ी खबर | Rahul Gandhi Saharanpur Rally | PM Modi Zelenskyy Meeting",
+            "artist": "Republic Bharat"
         },
         {
             "mood": "storm",
-            "videoId": "vG6wXSIyfhk",
-            "name": "TV Patrol Weekend Livestream | November 29, 2026 Full Episode Replay",
-            "artist": "ABS-CBN News"
+            "videoId": "Vr9bmWm-y78",
+            "name": "World News LIVE: Sachs’ Bombshell, “Ukraine Was a US Project!” Claims US Knew War Was Coming!",
+            "artist": "Times Now World"
+        },
+        {
+            "mood": "storm",
+            "videoId": "zqSE5Kes3XA",
+            "name": "LIVE | Hormuz Crisis: Four Tankers Ablaze as Iran Warns US Warships |  Firstpost Live",
+            "artist": "Firstpost"
         }
     ],
     "sourceFilters": {
